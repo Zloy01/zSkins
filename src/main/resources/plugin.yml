@@ -1,0 +1,17 @@
+main: ru.zskins.Main
+name: zSkins
+description: A Minecraft skin changer with a modern GUI.
+author: t.me/x_zloy
+version: 1.0.2
+api-version: '1.21'
+
+commands:
+  skin:
+    description: Access zSkins functionality
+    usage: /skin help
+    permission: zskins.command.skin
+
+permissions:
+  zskins.command.skin:
+    description: Allows using zSkins commands
+    default: op
